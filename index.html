@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EasyTech - شركة مصرية متخصصة في الدورات التدريبية، صيانة الأجهزة، والبرمجيات الصناعية">
+    <meta name="keywords" content="دورات حاسب، صيانة أجهزة، برمجيات، EasyTech، مصر">
+    <meta name="author" content="EasyTech">
+
+    <title>EasyTech - Smart Tech, Simple Life</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo v2.png">
+
+    <!-- Bootstrap 5 RTL CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts - Cairo for Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+
+    <!-- ========== Navbar ========== -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="images/logo v2.png" alt="EasyTech Logo" class="logo-img">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">عن الشركة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">مشاريعنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">آراء العملاء</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">تواصل معنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== Hero Section ========== -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-up">
+                    <h1 class="hero-title mb-3">
+                        <span class="brand-name">EasyTech</span>
+                    </h1>
+                    <h2 class="hero-subtitle mb-4">Smart Tech, Simple Life</h2>
+                    <p class="hero-description mb-4">
+                        شريكك الموثوق في عالم التكنولوجيا - نقدم أفضل الدورات التدريبية في علوم الحاسب،
+                        خدمات صيانة احترافية للأجهزة، وحلول برمجية متطورة مصممة خصيصاً لتلبية احتياجات الصناعات المختلفة
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary btn-lg me-3">
+                            <i class="bi bi-rocket-takeoff me-2"></i>
+                            استكشف خدماتنا
+                        </a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg">
+                            <i class="bi bi-telephone me-2"></i>
+                            تواصل معنا الآن
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=600&fit=crop" alt="Technology" class="img-fluid rounded-4 shadow-lg">
+                        <div class="floating-icon icon-1">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+                        <div class="floating-icon icon-2">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <div class="floating-icon icon-3">
+                            <i class="bi bi-gear"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== About Us Section ========== -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <h2 class="section-title">من نحن</h2>
+                    <p class="section-subtitle">تعرف على EasyTech وما نقدمه</p>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-lg-6" data-aos="fade-left">
+                    <p class="about-text">
+                        <strong>EasyTech</strong> هي شركة مصرية رائدة في مجال تكنولوجيا المعلومات، تأسست بهدف
+                        تبسيط التقنية وجعلها في متناول الجميع. نؤمن بأن التكنولوجيا يجب أن تكون ذكية وبسيطة
+                        في نفس الوقت، ولذلك نعمل على تقديم حلول مبتكرة تلبي احتياجات عملائنا بكفاءة عالية.
+                    </p>
+                    <p class="about-text">
+                        من خلال فريق عمل محترف ومتخصص، نقدم مجموعة متنوعة من الخدمات التي تشمل التدريب
+                        التقني المتقدم، الصيانة الشاملة للأجهزة، وتطوير البرمجيات المخصصة للصناعات المختلفة.
+                        نسعى دائماً لتحقيق رضا عملائنا وتجاوز توقعاتهم.
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop" alt="Our Team" class="img-fluid rounded-4 shadow">
+                </div>
+            </div>
+
+            <!-- Vision, Mission, Values -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-eye"></i>
+                        </div>
+                        <h3 class="feature-title">الرؤية</h3>
+                        <p class="feature-text">
+                            أن نكون الشركة الرائدة في مصر والشرق الأوسط في تقديم حلول تكنولوجية
+                            مبتكرة وميسرة تساهم في التحول الرقمي للمؤسسات والأفراد
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+                        <h3 class="feature-title">الرسالة</h3>
+                        <p class="feature-text">
+                            تمكين عملائنا من خلال توفير خدمات تقنية عالية الجودة، تدريب احترافي،
+                            وحلول برمجية متطورة تساعدهم على تحقيق أهدافهم بكفاءة وفاعلية
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h3 class="feature-title">القيم</h3>
+                        <p class="feature-text">
+                            الاحترافية في العمل، الابتكار المستمر، الجودة العالية،
+                            الالتزام بالمواعيد، والشفافية مع عملائنا في جميع التعاملات
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Counter -->
+            <div class="row g-4 stats-row">
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="500">0</h3>
+                        <p class="stat-label">عميل سعيد</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="200">0</h3>
+                        <p class="stat-label">مشروع منجز</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="10">0</h3>
+                        <p class="stat-label">سنوات خبرة</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon">
+                            <i class="bi bi-book"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="50">0</h3>
+                        <p class="stat-label">دورة تدريبية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Services Section ========== -->
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <h2 class="section-title">خدماتنا</h2>
+                    <p class="section-subtitle">نقدم مجموعة متكاملة من الخدمات التقنية الاحترافية</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Service 1: Training Courses -->
+                <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+                        <h3 class="service-title">دورات تدريبية في علوم الحاسب</h3>
+                        <p class="service-description">
+                            نوفر برامج تدريبية شاملة ومتخصصة في مختلف مجالات علوم الحاسب،
+                            يقدمها خبراء متخصصون لضمان أعلى جودة تعليمية
+                        </p>
+                        <ul class="service-list">
+                            <li><i class="bi bi-check-circle-fill"></i> البرمجة بلغات متعددة (Python, Java, C++)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> تصميم وتطوير المواقع (Frontend & Backend)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> الشبكات وأمن المعلومات</li>
+                            <li><i class="bi bi-check-circle-fill"></i> قواعد البيانات (SQL, NoSQL)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> الذكاء الاصطناعي والتعلم الآلي</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-primary mt-3">
+                            اعرف المزيد
+                            <i class="bi bi-arrow-left me-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2: IT Hardware -->
+                <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-tools"></i>
+                        </div>
+                        <h3 class="service-title">صيانة الأجهزة</h3>
+                        <p class="service-description">
+                            خدمات صيانة متكاملة لجميع أنواع الأجهزة الإلكترونية والشبكات،
+                            مع فريق فني مدرب على أعلى مستوى لضمان الأداء الأمثل
+                        </p>
+                        <ul class="service-list">
+                            <li><i class="bi bi-check-circle-fill"></i> صيانة الحواسيب المكتبية والمحمولة</li>
+                            <li><i class="bi bi-check-circle-fill"></i> إعداد وصيانة السيرفرات</li>
+                            <li><i class="bi bi-check-circle-fill"></i> تركيب وصيانة الشبكات السلكية واللاسلكية</li>
+                            <li><i class="bi bi-check-circle-fill"></i> حلول الطباعة والماسحات الضوئية</li>
+                            <li><i class="bi bi-check-circle-fill"></i> استعادة البيانات والنسخ الاحتياطي</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-primary mt-3">
+                            اعرف المزيد
+                            <i class="bi bi-arrow-left me-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Software Development -->
+                <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <h3 class="service-title">برامج مخصصة للصناعات</h3>
+                        <p class="service-description">
+                            نطور حلول برمجية متخصصة ومصممة خصيصاً لتلبية احتياجات
+                            المؤسسات والشركات في مختلف القطاعات الصناعية
+                        </p>
+                        <ul class="service-list">
+                            <li><i class="bi bi-check-circle-fill"></i> أنظمة تخطيط موارد المؤسسات (ERP)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> أنظمة إدارة علاقات العملاء (CRM)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> أنظمة إدارة المخازن والمستودعات</li>
+                            <li><i class="bi bi-check-circle-fill"></i> تطبيقات الويب والموبايل المخصصة</li>
+                            <li><i class="bi bi-check-circle-fill"></i> حلول التجارة الإلكترونية</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-primary mt-3">
+                            اعرف المزيد
+                            <i class="bi bi-arrow-left me-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Portfolio Section ========== -->
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <h2 class="section-title">مشاريعنا</h2>
+                    <p class="section-subtitle">نماذج من أعمالنا الناجحة</p>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="row mb-4">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <div class="portfolio-filter">
+                        <button class="filter-btn active" data-filter="all">الكل</button>
+                        <button class="filter-btn" data-filter="training">دورات تدريبية</button>
+                        <button class="filter-btn" data-filter="software">برمجيات</button>
+                        <button class="filter-btn" data-filter="hardware">صيانة</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Items -->
+            <div class="row g-4 portfolio-grid">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="software" data-aos="zoom-in">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=350&fit=crop" alt="ERP System">
+                            <div class="portfolio-overlay">
+                                <h4>نظام ERP متكامل</h4>
+                                <p>نظام إدارة موارد مؤسسية لشركة تصنيع</p>
+                                <button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal1">
+                                    عرض التفاصيل
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">برمجيات</span>
+                            <h4 class="portfolio-title">نظام ERP متكامل</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="training" data-aos="zoom-in">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&h=350&fit=crop" alt="Python Course">
+                            <div class="portfolio-overlay">
+                                <h4>دورة البرمجة بلغة Python</h4>
+                                <p>دورة شاملة للمبتدئين والمحترفين</p>
+                                <button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal2">
+                                    عرض التفاصيل
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">دورات تدريبية</span>
+                            <h4 class="portfolio-title">دورة البرمجة بلغة Python</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="hardware" data-aos="zoom-in">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500&h=350&fit=crop" alt="Network Setup">
+                            <div class="portfolio-overlay">
+                                <h4>إعداد شبكة شركة</h4>
+                                <p>بنية تحتية كاملة لشركة متوسطة</p>
+                                <button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal3">
+                                    عرض التفاصيل
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">صيانة</span>
+                            <h4 class="portfolio-title">إعداد شبكة شركة</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="software" data-aos="zoom-in">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=500&h=350&fit=crop" alt="Mobile App">
+                            <div class="portfolio-overlay">
+                                <h4>تطبيق موبايل للتجارة الإلكترونية</h4>
+                                <p>تطبيق Android & iOS لمتجر إلكتروني</p>
+                                <button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal4">
+                                    عرض التفاصيل
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">برمجيات</span>
+                            <h4 class="portfolio-title">تطبيق التجارة الإلكترونية</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="training" data-aos="zoom-in">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500&h=350&fit=crop" alt="Cybersecurity Course">
+                            <div class="portfolio-overlay">
+                                <h4>دورة أمن المعلومات والحماية</h4>
+                                <p>برنامج تدريبي متقدم في الأمن السيبراني</p>
+                                <button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal5">
+                                    عرض التفاصيل
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">دورات تدريبية</span>
+                            <h4 class="portfolio-title">دورة أمن المعلومات</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="software" data-aos="zoom-in">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=350&fit=crop" alt="CRM System">
+                            <div class="portfolio-overlay">
+                                <h4>نظام إدارة العملاء CRM</h4>
+                                <p>حل متكامل لإدارة علاقات العملاء</p>
+                                <button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#portfolioModal6">
+                                    عرض التفاصيل
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">برمجيات</span>
+                            <h4 class="portfolio-title">نظام CRM متكامل</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Testimonials Section ========== -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <h2 class="section-title">ماذا يقول عملاؤنا</h2>
+                    <p class="section-subtitle">آراء عملائنا تعكس جودة خدماتنا</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="3"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <!-- Testimonial 1 -->
+                            <div class="carousel-item active">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-avatar">
+                                        <img src="https://i.pravatar.cc/150?img=12" alt="أحمد محمود">
+                                    </div>
+                                    <div class="testimonial-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "خدمة ممتازة واحترافية عالية. قام فريق EasyTech بتطوير نظام ERP كامل لشركتنا،
+                                        والنتيجة كانت أكثر من رائعة. النظام سهل الاستخدام وحل الكثير من المشاكل التي
+                                        كنا نواجهها. أنصح بالتعامل معهم بشدة."
+                                    </p>
+                                    <h5 class="testimonial-name">أحمد محمود</h5>
+                                    <p class="testimonial-position">مدير عام - شركة النصر للصناعات</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 2 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-avatar">
+                                        <img src="https://i.pravatar.cc/150?img=32" alt="سارة علي">
+                                    </div>
+                                    <div class="testimonial-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "التحقت بدورة البرمجة بلغة Python وكانت تجربة رائعة. المدربون محترفون والمادة
+                                        العلمية قوية جداً. استفدت كثيراً وأصبحت قادرة على بناء مشاريع حقيقية.
+                                        شكراً لفريق EasyTech على هذا المجهود الرائع."
+                                    </p>
+                                    <h5 class="testimonial-name">سارة علي</h5>
+                                    <p class="testimonial-position">مطورة برمجيات - مستقلة</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 3 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-avatar">
+                                        <img src="https://i.pravatar.cc/150?img=15" alt="محمد حسن">
+                                    </div>
+                                    <div class="testimonial-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "تعاملت مع EasyTech لصيانة أجهزة الشركة وإعداد الشبكة الداخلية. الفريق الفني
+                                        كان على مستوى عالٍ من الاحترافية والكفاءة. تم إنجاز العمل في الوقت المحدد
+                                        وبجودة ممتازة. بالتأكيد سأتعامل معهم مجدداً."
+                                    </p>
+                                    <h5 class="testimonial-name">محمد حسن</h5>
+                                    <p class="testimonial-position">مدير تقنية المعلومات - مجموعة الأمل التجارية</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 4 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-avatar">
+                                        <img src="https://i.pravatar.cc/150?img=47" alt="منى عبدالله">
+                                    </div>
+                                    <div class="testimonial-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "أشكر فريق EasyTech على تطوير تطبيق الموبايل لمتجرنا الإلكتروني. التطبيق
+                                        سهل وسريع ويوفر تجربة مستخدم رائعة. زادت المبيعات بشكل ملحوظ بعد إطلاق
+                                        التطبيق. أنصح بهم بشدة لأي مشروع تقني."
+                                    </p>
+                                    <h5 class="testimonial-name">منى عبدالله</h5>
+                                    <p class="testimonial-position">مديرة - متجر الياسمين الإلكتروني</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                            <span class="visually-hidden">السابق</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                            <span class="visually-hidden">التالي</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Contact Section ========== -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <h2 class="section-title">تواصل معنا</h2>
+                    <p class="section-subtitle">نحن هنا للإجابة على استفساراتك</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Contact Form -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">الاسم الكامل *</label>
+                                        <input type="text" class="form-control" id="name" name="name"
+                                               required minlength="3" maxlength="50"
+                                               pattern="^[\u0600-\u06FFa-zA-Z\s]+$">
+                                        <div class="invalid-feedback">
+                                            يرجى إدخال الاسم الكامل (3 أحرف على الأقل)
+                                        </div>
+                                        <div class="valid-feedback">
+                                            ممتاز!
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">البريد الإلكتروني *</label>
+                                        <input type="email" class="form-control" id="email" name="email"
+                                               required
+                                               pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
+                                        <div class="invalid-feedback">
+                                            يرجى إدخال بريد إلكتروني صحيح
+                                        </div>
+                                        <div class="valid-feedback">
+                                            ممتاز!
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">رقم الهاتف *</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone"
+                                               required
+                                               pattern="^(010|011|012|015)[0-9]{8}$"
+                                               placeholder="مثال: 01012345678">
+                                        <div class="invalid-feedback">
+                                            يرجى إدخال رقم هاتف مصري صحيح (يبدأ بـ 010، 011، 012، أو 015)
+                                        </div>
+                                        <div class="valid-feedback">
+                                            ممتاز!
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="subject" class="form-label">الموضوع</label>
+                                        <input type="text" class="form-control" id="subject" name="subject"
+                                               maxlength="100">
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="message" class="form-label">الرسالة *</label>
+                                        <textarea class="form-control" id="message" name="message" rows="5"
+                                                  required minlength="10" maxlength="1000"></textarea>
+                                        <div class="invalid-feedback">
+                                            يرجى إدخال رسالتك (10 أحرف على الأقل)
+                                        </div>
+                                        <div class="valid-feedback">
+                                            ممتاز!
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        <span class="btn-text">إرسال الرسالة</span>
+                                        <span class="btn-loading d-none">
+                                            <span class="spinner-border spinner-border-sm me-2"></span>
+                                            جارٍ الإرسال...
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="formMessage" class="alert mt-3 d-none"></div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="contact-info">
+                        <h3 class="contact-info-title mb-4">معلومات الاتصال</h3>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>العنوان</h5>
+                                <p>القاهرة، مصر<br>شارع الجامعة، مدينة نصر</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="bi bi-telephone"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>الهاتف</h5>
+                                <p dir="ltr">+20 123 456 7890</p>
+                                <p dir="ltr">+20 111 222 3333</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>البريد الإلكتروني</h5>
+                                <p>info@easytech.com</p>
+                                <p>support@easytech.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="bi bi-clock"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>ساعات العمل</h5>
+                                <p>السبت - الخميس: 9 صباحاً - 6 مساءً</p>
+                                <p>الجمعة: مغلق</p>
+                            </div>
+                        </div>
+
+                        <div class="social-links mt-4">
+                            <h5 class="mb-3">تابعنا على</h5>
+                            <a href="#" class="social-link facebook" aria-label="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="social-link instagram" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link linkedin" aria-label="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link twitter" aria-label="Twitter">
+                                <i class="bi bi-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Footer Column 1: About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <img src="images/logo v2.png" alt="EasyTech Logo" class="footer-logo mb-3">
+                        <p class="footer-text">
+                            EasyTech - شريكك الموثوق في عالم التكنولوجيا. نقدم حلول تقنية مبتكرة
+                            وميسرة لتحقيق أهدافك بكفاءة واحترافية.
+                        </p>
+                        <p class="footer-slogan">Smart Tech, Simple Life</p>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2: Quick Links -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h4 class="footer-widget-title">روابط سريعة</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="bi bi-chevron-left"></i> الرئيسية</a></li>
+                            <li><a href="#about"><i class="bi bi-chevron-left"></i> عن الشركة</a></li>
+                            <li><a href="#services"><i class="bi bi-chevron-left"></i> الخدمات</a></li>
+                            <li><a href="#portfolio"><i class="bi bi-chevron-left"></i> المشاريع</a></li>
+                            <li><a href="#testimonials"><i class="bi bi-chevron-left"></i> آراء العملاء</a></li>
+                            <li><a href="#contact"><i class="bi bi-chevron-left"></i> تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Footer Column 3: Contact -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h4 class="footer-widget-title">تواصل معنا</h4>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="bi bi-geo-alt"></i>
+                                <span>القاهرة، مصر - شارع الجامعة، مدينة نصر</span>
+                            </li>
+                            <li>
+                                <i class="bi bi-telephone"></i>
+                                <span dir="ltr">+20 123 456 7890</span>
+                            </li>
+                            <li>
+                                <i class="bi bi-envelope"></i>
+                                <span>info@easytech.com</span>
+                            </li>
+                        </ul>
+                        <div class="footer-social mt-3">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <p class="copyright">
+                            &copy; 2026 <strong>EasyTech</strong>. جميع الحقوق محفوظة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== Fixed Elements ========== -->
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top" aria-label="العودة للأعلى">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/201234567890" class="whatsapp-float" target="_blank" aria-label="تواصل معنا على واتساب">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Social Media Float -->
+    <div class="social-float">
+        <a href="#" class="social-float-item facebook" aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="social-float-item instagram" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+        </a>
+        <a href="#" class="social-float-item linkedin" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="#" class="social-float-item twitter" aria-label="Twitter">
+            <i class="bi bi-twitter"></i>
+        </a>
+    </div>
+
+    <!-- Portfolio Modals (Sample Modal) -->
+    <div class="modal fade" id="portfolioModal1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">نظام ERP متكامل</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop" alt="ERP System" class="img-fluid rounded mb-3">
+                    <h6>التفاصيل:</h6>
+                    <p>
+                        نظام إدارة موارد مؤسسية شامل تم تطويره خصيصاً لشركة تصنيع كبرى.
+                        يشمل النظام إدارة المخزون، الموارد البشرية، المحاسبة، والمبيعات.
+                    </p>
+                    <h6>التقنيات المستخدمة:</h6>
+                    <p>PHP, Laravel, MySQL, Vue.js, Bootstrap</p>
+                    <h6>مدة التنفيذ:</h6>
+                    <p>6 أشهر</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional modals for other projects would go here (Modal 2-6) -->
+
+    <!-- ========== Scripts ========== -->
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/emailjs-config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dark-mode.js"></script>
+    <script src="js/animations.js"></script>
+
+</body>
+</html>

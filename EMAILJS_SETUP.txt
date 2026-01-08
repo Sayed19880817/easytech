@@ -1,0 +1,70 @@
+========================================
+  EmailJS Setup Guide - Quick Reference
+========================================
+
+STEP 1: Create EmailJS Account
+-------------------------------
+1. Go to https://www.emailjs.com/
+2. Click "Sign Up" and create account
+3. Verify your email
+
+STEP 2: Add Email Service
+--------------------------
+1. Go to "Email Services"
+2. Click "Add New Service"
+3. Choose "Gmail"
+4. Connect: sa.zizo123sa@gmail.com
+5. Copy and save SERVICE_ID
+
+STEP 3: Create Email Template
+------------------------------
+1. Go to "Email Templates"
+2. Click "Create New Template"
+3. Name: "easytech_contact_form"
+4. To Email: sa.zizo123sa@gmail.com
+5. From Name: EasyTech Contact Form
+6. Reply To: {{from_email}}
+7. Copy and save TEMPLATE_ID
+
+Template Variables:
+- {{from_name}}
+- {{from_email}}
+- {{phone}}
+- {{subject}}
+- {{message}}
+
+STEP 4: Get Public Key
+----------------------
+1. Go to "Account" → "General"
+2. Copy PUBLIC_KEY
+
+STEP 5: Update Configuration
+-----------------------------
+Edit file: js/emailjs-config.js
+
+Replace:
+- YOUR_PUBLIC_KEY with your actual public key
+- YOUR_SERVICE_ID with your service ID
+- YOUR_TEMPLATE_ID with your template ID
+
+Example:
+--------
+publicKey: 'user_xYz123AbC456DeF',
+serviceId: 'service_gmail_123',
+templateId: 'template_easytech_001',
+
+STEP 6: Test
+------------
+1. Open index.html in browser
+2. Fill contact form
+3. Submit
+4. Check email: sa.zizo123sa@gmail.com
+
+========================================
+
+FREE PLAN LIMIT: 200 emails/month
+
+For detailed Arabic guide, see:
+EMAILJS_SETUP_GUIDE.md
+
+========================================
